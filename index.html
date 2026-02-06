@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="超级AI播客与音视频生成器 - 全自动内容工厂。输入一个主题，自动生成播客、横版视频、竖版短视频、图文摘要与多语版本。" />
+  <title>超级AI播客与音视频生成器｜全自动内容工厂</title>
+
+  <!-- ===== Analytics Config (replace with real IDs) ===== -->
+  <script>
+    window.APP_CONFIG = {
+      apiBaseUrl: "https://your-api-domain.com",
+      ga4MeasurementId: "G-XXXXXXXXXX",
+      metaPixelId: "123456789012345"
+    };
+  </script>
+
+  <!-- ===== GA4 ===== -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    gtag("js", new Date());
+    gtag("config", "G-XXXXXXXXXX");
+  </script>
+
+  <!-- ===== Meta Pixel ===== -->
+  <script>
+    !(function(f,b,e,v,n,t,s){
+      if(f.fbq) return;
+      n=f.fbq=function(){ n.callMethod ? n.callMethod.apply(n,arguments) : n.queue.push(arguments); };
+      if(!f._fbq) f._fbq=n;
+      n.push=n; n.loaded=!0; n.version="2.0"; n.queue=[];
+      t=b.createElement(e); t.async=!0; t.src=v;
+      s=b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t,s);
+    })(window, document, "script", "https://connect.facebook.net/en_US/fbevents.js");
+    fbq("init", "123456789012345");
+    fbq("track", "PageView");
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=123456789012345&ev=PageView&noscript=1"/>
+  </noscript>
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="#top">
+        <span class="brand-dot"></span>
+        <span>SuperContent AI</span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#product">产品</a>
+        <a href="#solutions">解决方案</a>
+        <a href="#templates">模板库</a>
+        <a href="#cases">案例</a>
+        <a href="#pricing">定价</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-cta">
+        <button class="btn btn-ghost js-open-modal" data-modal="demoModal">观看演示</button>
+        <button class="btn btn-primary js-open-modal" data-modal="trialModal">免费开始</button>
+      </div>
+
+      <button class="menu-btn" id="menuBtn" aria-label="打开菜单">菜单</button>
+    </div>
+
+    <div class="container mobile-nav" id="mobileNav">
+      <a href="#product">产品</a>
+      <a href="#solutions">解决方案</a>
+      <a href="#templates">模板库</a>
+      <a href="#cases">案例</a>
+      <a href="#pricing">定价</a>
+      <a href="#faq">FAQ</a>
+      <div class="mobile-nav-actions">
+        <button class="btn btn-ghost js-open-modal" data-modal="demoModal">观看演示</button>
+        <button class="btn btn-primary js-open-modal" data-modal="trialModal">免费开始</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="section hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="badge">全自动内容工厂 · 播客 + 视频 + 分发 + 复盘</span>
+          <h1>让内容生产，从“项目制”变成“流水线”</h1>
+          <p>
+            输入一个主题，自动生成播客、横版视频、竖版短视频、图文摘要与多语版本。
+            从选题到发布再到复盘，全部在一个工作台完成。
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-primary js-open-modal" data-modal="trialModal">免费开始生成</button>
+            <button class="btn btn-ghost js-open-modal" data-modal="demoModal">90秒了解如何运转</button>
+          </div>
+          <div class="hero-note">无需剪辑基础｜支持团队协作｜企业级版权与合规护栏</div>
+        </div>
+
+        <div class="mock" aria-label="产品工作台预览">
+          <div class="mock-top">
+            <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+            <span class="mock-title">自动化工作台 · 生成任务 #A1024</span>
+          </div>
+          <div class="pipeline">
+            <div class="node"><span>选题策略：AI 生成内容日历</span><span class="tag ok">已完成</span></div>
+            <div class="node"><span>脚本工坊：双人播客 12 分钟</span><span class="tag ok">已完成</span></div>
+            <div class="node"><span>音频引擎：中文 + 英文配音</span><span class="tag ok">已完成</span></div>
+            <div class="node"><span>视频编排：横版 + 竖版自动改版</span><span class="tag wait">处理中</span></div>
+            <div class="node"><span>分发中心：YouTube / 抖音 / 小红书</span><span class="tag">排队中</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container stats">
+        <div class="stat"><strong>10,000+</strong><span>创作者与品牌团队正在使用</span></div>
+        <div class="stat"><strong>2,300,000+</strong><span>分钟内容已生成</span></div>
+        <div class="stat"><strong>30+</strong><span>语言与地区口音支持</span></div>
+        <div class="stat"><strong>99.9%</strong><span>平台发布稳定率</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="product">
+      <div class="container">
+        <span class="badge">价值总览</span>
+        <h2 class="section-title">你得到的不只是生成工具，而是一整条可复用生产线</h2>
+        <div class="grid-4">
+          <article class="card"><h3>更快</h3><p>分钟级生成可发布内容，而不是仅有草稿。</p></article>
+          <article class="card"><h3>更多</h3><p>一次输入，自动派生多平台、多时长、多语言版本。</p></article>
+          <article class="card"><h3>更稳</h3><p>品牌资产、版权规则、合规策略统一管控。</p></article>
+          <article class="card"><h3>更聪明</h3><p>基于播放数据自动优化下一期选题与结构。</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="solutions">
+      <div class="container">
+        <span class="badge">解决方案</span>
+        <h2 class="section-title">适配不同业务团队的内容生产需求</h2>
+        <div class="grid-2">
+          <article class="card"><h3>品牌营销团队</h3><p>批量生成内容矩阵，统一品牌表达与审校机制。</p></article>
+          <article class="card"><h3>知识IP与课程团队</h3><p>长音频自动拆条短视频，系列内容稳定连载。</p></article>
+          <article class="card"><h3>新闻与资讯团队</h3><p>热点快速解读，多语版本同步发布。</p></article>
+          <article class="card"><h3>跨境与出海团队</h3><p>多语言配音与本地化字幕，区域账号矩阵统一管理。</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="templates">
+      <div class="container">
+        <span class="badge">模板库</span>
+        <h2 class="section-title">开箱即用模板，让每个行业都有最佳实践</h2>
+        <div class="grid-3">
+          <article class="card"><h3>播客访谈模板</h3><p>人物访谈与观点对谈。</p></article>
+          <article class="card"><h3>每日热点解读</h3><p>快速追热点与评论。</p></article>
+          <article class="card"><h3>电商带货短视频</h3><p>卖点拆解与活动转化。</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="cases">
+      <div class="container">
+        <span class="badge">案例结果</span>
+        <h2 class="section-title">可量化的增长结果，来自真实团队</h2>
+        <div class="grid-3">
+          <article class="card"><h3>知识IP账号</h3><p>发布频率提升 <strong>5.2x</strong>，完播率提升 <strong>23%</strong>。</p></article>
+          <article class="card"><h3>跨境电商品牌</h3><p>制作成本下降 <strong>61%</strong>，效率提升 <strong>4.8x</strong>。</p></article>
+          <article class="card"><h3>企业营销团队</h3><p>月产能从 <strong>18</strong> 条提升到 <strong>126</strong> 条。</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section pricing" id="pricing">
+      <div class="container">
+        <span class="badge">定价方案</span>
+        <h2 class="section-title">按产能与协作规模选择方案</h2>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Starter</h3><p>个人 / 小团队</p>
+            <div class="price">￥399 <small>/ 月</small></div>
+            <ul class="list"><li>每月 300 分钟</li><li>标准模板</li><li>基础发布</li></ul>
+            <div class="card-actions"><button class="btn btn-primary js-open-modal" data-modal="trialModal">免费试用</button></div>
+          </article>
+          <article class="card">
+            <span class="pill">推荐</span>
+            <h3>Pro</h3><p>增长团队</p>
+            <div class="price">￥1,499 <small>/ 月</small></div>
+            <ul class="list"><li>每月 2,000 分钟</li><li>高级模板</li><li>A/B 实验</li></ul>
+            <div class="card-actions"><button class="btn btn-primary js-open-modal" data-modal="trialModal">开始使用</button></div>
+          </article>
+          <article class="card">
+            <h3>Business</h3><p>品牌与机构</p>
+            <div class="price">定制 <small>报价</small></div>
+            <ul class="list"><li>高配分钟包</li><li>SSO 与审计</li><li>私有化可选</li></ul>
+            <div class="card-actions"><button class="btn btn-primary js-open-modal" data-modal="demoModal">预约咨询</button></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <span class="badge">FAQ</span>
+        <h2 class="section-title">常见问题</h2>
+        <div class="faq-list">
+          <article class="faq-item active">
+            <button class="faq-q">生成内容可以商用吗？<span>+</span></button>
+            <div class="faq-a">支持商用，具体受素材与语音授权策略影响，发布前会有版权提示。</div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-q">支持哪些语言？<span>+</span></button>
+            <div class="faq-a">支持 30+ 语言与地区口音，可生成多语配音与字幕。</div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-q">没有剪辑经验能用吗？<span>+</span></button>
+            <div class="faq-a">可以，新手模式通常 10 分钟内可产出第一条内容。</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="final-cta">
+          <h2 class="section-title final-title">今天开始，让你的内容团队进入自动化产能时代</h2>
+          <p class="section-subtitle final-subtitle">创建第一个项目，体验从选题到发布的全流程自动化。</p>
+          <div class="hero-actions center">
+            <button class="btn btn-primary js-open-modal" data-modal="trialModal">免费开始（7天试用）</button>
+            <button class="btn btn-ghost js-open-modal" data-modal="demoModal">预约 1 对 1 演示</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div><h4>产品</h4><a href="#product">功能</a><a href="#templates">模板库</a></div>
+      <div><h4>解决方案</h4><a href="#solutions">品牌营销</a><a href="#solutions">出海增长</a></div>
+      <div><h4>资源</h4><a href="#cases">案例</a><a href="#faq">FAQ</a></div>
+      <div><h4>联系</h4><a href="mailto:support@yourbrand.com">support@yourbrand.com</a></div>
+    </div>
+    <div class="container copyright">© 2026 SuperContent AI. All rights reserved.</div>
+  </footer>
+
+  <!-- Trial Modal -->
+  <div class="modal" id="trialModal" aria-hidden="true">
+    <div class="modal-overlay js-close-modal"></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="trialTitle">
+      <button class="modal-close js-close-modal" aria-label="关闭">×</button>
+      <h3 id="trialTitle">免费试用申请</h3>
+      <p class="modal-sub">留下信息，我们会为你开通试用环境。</p>
+
+      <form id="trialForm" class="form">
+        <label>姓名<input type="text" name="name" required /></label>
+        <label>邮箱<input type="email" name="email" required /></label>
+        <label>公司/团队<input type="text" name="company" required /></label>
+        <label>月内容产量（选填）<input type="text" name="volume" placeholder="例如：每月 100 条短视频" /></label>
+        <input type="hidden" name="source" value="trial_modal" />
+        <button class="btn btn-primary" type="submit">提交申请</button>
+        <p class="form-tip">提交即表示你同意隐私政策与服务条款。</p>
+        <p class="form-msg" id="trialMsg"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Demo Modal -->
+  <div class="modal" id="demoModal" aria-hidden="true">
+    <div class="modal-overlay js-close-modal"></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="demoTitle">
+      <button class="modal-close js-close-modal" aria-label="关闭">×</button>
+      <h3 id="demoTitle">预约 1 对 1 演示</h3>
+      <p class="modal-sub">告诉我们你的目标，我们安排顾问与你沟通。</p>
+
+      <form id="demoForm" class="form">
+        <label>姓名<input type="text" name="name" required /></label>
+        <label>工作邮箱<input type="email" name="email" required /></label>
+        <label>手机号<input type="tel" name="phone" required /></label>
+        <label>你的目标<textarea name="goal" rows="3" required placeholder="例如：希望建立多语言视频矩阵"></textarea></label>
+        <input type="hidden" name="source" value="demo_modal" />
+        <button class="btn btn-primary" type="submit">提交预约</button>
+        <p class="form-tip">我们将在 1 个工作日内与你联系。</p>
+        <p class="form-msg" id="demoMsg"></p>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
